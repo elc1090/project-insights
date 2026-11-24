@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="en-US" class="transparentSkybridgeBackground desktopSkybridge dark" data-theme="dark" style="color-scheme: dark; --safe-area-inset-top: 0px; --safe-area-inset-bottom: 0px; --safe-area-inset-left: 0px; --safe-area-inset-right: 0px;"><head><style>@layer sandbox-defaults{html,body,#root{margin:0;padding:0}}</style><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final project (2026b) · Commit activity</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f8;color:#173344;font:15px system-ui,sans-serif}main{max-width:1160px;margin:auto;padding:32px 20px}h1{font-size:clamp(28px,5vw,44px);margin:0}h2{margin:0 0 8px;font-size:22px}p{line-height:1.55}section{background:white;border:1px solid #d7e3e9;border-radius:14px;padding:18px;margin-top:20px}.scroll{overflow:auto}table{border-spacing:3px;width:100%;min-width:790px;text-align:center}th{font-size:12px}td{padding:0;height:26px}.cell{width:100%;height:26px;border-radius:4px;border:0;font:inherit;font-size:12px;cursor:pointer}.tools,.legend{display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center}.tools button{border:1px solid #819daa;background:#fff;color:inherit;border-radius:6px;padding:8px;cursor:pointer}.profile{display:grid;grid-template-columns:52px 1fr 45px;gap:8px;align-items:center;margin:6px 0}.bar{height:17px;display:flex;background:#eef3f6;border-radius:4px;overflow:hidden}.dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px}.legend{font-size:13px}.repo a{display:block;font-size:11px;max-width:175px;overflow-wrap:anywhere}#detail{min-height:24px;font-weight:600;color:#23586c}details{margin-top:15px}
+
+#iso{width:100%;min-width:760px;display:block}
+#iso .column{cursor:pointer}
+#iso .column:focus{outline:none;stroke:#102b3a;stroke-width:1.4}
+.axis{fill:#355366;font-size:11px}
+#iso-key{margin:12px 0}
+</style>
+<style>html, body, #root {
+      margin-top: 0; margin-bottom: 0; padding-top: 0; padding-bottom: 0;
+      
+    }
+html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}html,body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Helvetica Neue,Arial,sans-serif!important}button,input,textarea,select{font-family:inherit}html{background-color:transparent}html.chatgptOled.dark,html.mobileSkybridge.dark{background-color:#000}@supports (font: -apple-system-body){html.mobileSkybridge{font:-apple-system-body}}html.desktopSkybridge.dark{background-color:#1e1e1e}html.transparentSkybridgeBackground,html.transparentSkybridgeBackground.dark{background-color:transparent}html.androidSkybridge,html.androidSkybridge body,html.androidSkybridge *{-webkit-tap-highlight-color:rgba(255,255,255,0)}html.androidSkybridge *::selection,html.androidSkybridge *::-moz-selection{background:#fff0;color:inherit}</style></head><body><main>
+<h1>Final project (2026b) · Commit activity</h1>
+<p>29 October–23 November 2026 · São Paulo time · <strong id="totals">17 repositories · 286 commits</strong></p>
+<div class="tools"><label id="identity"><input type="checkbox" id="show"> Show repository URLs</label><button id="export">Download anonymous copy</button></div>
+<section>
+<h2>Isometric timeline</h2>
+<p>Column height shows commits on a project-day. Each colored segment shows how many were classified under that type of change.</p>
+<div class="legend" id="iso-key"></div>
+<div class="scroll"><svg id="iso" role="group" aria-label="Isometric chart of commit activity by project and day" viewBox="0 0 1119 973.9994162285399"></svg></div>
+<p id="iso-detail" aria-live="polite"></p>
+</section>
+<section>
+<h2>Daily timeline</h2>
+<p>Each cell shows the number of commits on that day. Select a cell for its breakdown.</p>
+<div class="scroll"><table id="timeline"></table></div>
+<p id="detail" aria-live="polite"></p>
+</section>
+<section>
+<h2>Types of changes</h2>
+<p>Bar segments count commits by their primary change type. The bars share the same scale.</p>
+<div class="legend" id="legend"></div>
+<div id="profile"></div>
+<details open=""><summary>How to read the categories</summary>
+<p>Each commit gets one label, in this order: merge, import/setup, application code, tests, documentation-only, configuration/other, assets/data, maintenance, or unclear. Dates use Git committer timestamps, which can differ from push dates. Labels use changed-file categories, conventional test paths, and a short list of import/setup signals. Mixed commits may cover several kinds of work. The labels can be used as evidence of what changed, but they do not establish correctness, effort, or learning.</p>
+</details>
+</section>
+</main>
+<script type="application/json" id="data">{"projects":[{"id":"P01","days":[{},{},{},{},{},{},{},{},{"Import / setup":1},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{"Application code":6,"Documentation":2}]},{"id":"P02","days":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{"Application code":1},{"Application code":1},{},{"Application code":2,"Configuration":1},{"Application code":3,"Documentation":1},{"Assets / data":1,"Application code":4},{"Application code":2,"Merge":1,"Documentation":1}]},{"id":"P03","days":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{"Documentation":2,"Import / setup":1},{"Application code":1},{"Application code":3,"Merge":1,"Configuration":1,"Documentation":3,"Tests":1},{"Application code":2},{"Application code":1},{"Application code":1},{},{},{"Application code":3,"Configuration":1}]},{"id":"P04","days":[{},{},{},{},{},{},{},{},{"Import / setup":1},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}]},{"id":"P05","days":[{},{},{},{},{},{},{},{},{},{},{},{},{"Merge":2,"Application code":2},{"Merge":2,"Application code":2},{},{},{},{},{"Merge":2,"Application code":2},{},{},{},{},{},{"Application code":3,"Merge":1},{"Documentation":3,"Merge":11,"Application code":16}]},{"id":"P06","days":[{},{},{},{},{},{},{},{},{"Import / setup":1},{},{},{},{},{},{"Import / setup":1},{},{},{},{},{},{},{},{},{"Configuration":1,"Application code":1},{"Assets / data":1,"Application code":1},{"Documentation":1}]},{"id":"P07","days":[{},{},{},{},{},{},{},{"Application code":5},{"Application code":3},{"Application code":5},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{"Application code":6,"Documentation":1},{"Assets / data":1,"Documentation":8,"Application code":31}]},{"id":"P08","days":[{},{},{},{},{},{},{},{},{"Import / setup":1},{},{},{"Application code":6},{"Application code":1},{"Application code":2},{},{"Application code":1},{},{},{"Application code":1},{"Application code":5},{},{},{"Application code":1},{},{},{"Application code":5}]},{"id":"P09","days":[{},{},{},{},{},{"Application code":3},{},{},{},{},{},{},{},{},{"Application code":2},{},{},{},{},{"Application code":1},{},{},{},{},{},{"Assets / data":1,"Documentation":2,"Application code":3,"Merge":1}]},{"id":"P10","days":[{},{},{"Application code":1},{"Configuration":4},{"Merge":5},{},{},{},{},{},{},{},{},{},{},{},{},{"Application code":2},{"Application code":1},{},{},{},{},{"Application code":5},{"Documentation":2,"Configuration":3,"Application code":5,"Assets / data":1},{}]},{"id":"P11","days":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{"Application code":1}]},{"id":"P12","days":[{},{"Application code":1},{},{},{},{"Application code":2},{},{"Application code":1},{},{},{},{},{"Application code":1},{},{"Application code":1,"Documentation":1},{"Application code":1},{"Tests":2},{"Tests":4},{},{},{},{},{},{"Tests":6},{},{"Assets / data":2,"Application code":1}]},{"id":"P13","days":[{},{},{},{},{},{"Application code":2},{},{"Application code":3,"Configuration":1},{},{},{},{},{},{"Application code":3},{},{},{},{},{},{},{},{},{},{},{},{}]},{"id":"P14","days":[{},{},{},{},{},{},{},{},{"Import / setup":1},{},{},{},{},{},{},{},{"Import / setup":1},{},{},{},{},{},{"Application code":1},{"Documentation":1,"Assets / data":1,"Application code":2},{},{}]},{"id":"P15","days":[{},{},{},{},{},{},{},{},{"Import / setup":1},{},{},{},{},{"Application code":1},{},{},{"Application code":1},{},{},{},{},{},{},{"Application code":2},{"Application code":1},{}]},{"id":"P16","days":[{},{},{"Documentation":2},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{"Application code":2},{},{},{},{},{},{"Application code":2},{"Assets / data":1,"Application code":4,"Configuration":1}]},{"id":"P17","days":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{"Import / setup":1},{},{},{},{}]}],"days":["2026-10-29","2026-10-30","2026-10-31","2026-11-01","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-07","2026-11-08","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-14","2026-11-15","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-21","2026-11-22","2026-11-23"],"categories":["Application code","Tests","Configuration","Documentation","Assets / data","Maintenance","Import / setup","Merge","Unclear"]}</script>
+<script>
+const data=JSON.parse(document.getElementById('data').textContent);
+const colors=['#00776d','#3c67ad','#5a4399','#9a571d','#61782a','#406372','#ba4560','#536070','#8d8176'];
+const total = counts => Object.values(counts).reduce((a,b)=>a+b,0);
+const combine = days => Object.fromEntries(data.categories.map(type=>[type,days.reduce((sum,day)=>sum+(day[type]||0),0)]));
+const aggregates = data.projects.map(p=>combine(p.days));
+const max = Math.max(...aggregates.map(total),1);
+const show=document.getElementById('show');
+show.checked=false;
+const hasUrls=data.projects.some(p=>p.url);
+document.getElementById('identity').hidden=!hasUrls;
+document.getElementById('export').hidden=!hasUrls;
+document.getElementById('totals').textContent=data.projects.length+' repositories · '+aggregates.reduce((n,p)=>n+total(p),0)+' commits';
+function add(parent,tag,value) {
+  const el=document.createElement(tag);
+  if(value!==undefined) el.textContent=value;
+  parent.append(el);
+  return el;
+}
+function renderIsometric() {
+  const svg=document.getElementById('iso');
+  svg.replaceChildren();
+  const step=23;
+  const rise=step/Math.sqrt(3);
+  const unit=8;
+  const nx=data.days.length;
+  const ny=data.projects.length;
+  const peak=Math.max(1,...data.projects.flatMap(project=>project.days.map(total)));
+  const left=ny*step+65;
+  const top=peak*unit+28;
+  const width=left+nx*step+65;
+  const height=top+(nx+ny)*rise+55;
+  svg.setAttribute('viewBox',`0 0 ${width} ${height}`);
+  const projectPoint=(x,y,z=0)=>[left+(x-y)*step,top+(x+y)*rise-z*unit];
+  function shape(parent,tag,attrs,value) {
+    const node=document.createElementNS('http://www.w3.org/2000/svg',tag);
+    for(const [key,val] of Object.entries(attrs)) node.setAttribute(key,val);
+    if(value!==undefined) node.textContent=value;
+    parent.append(node);
+    return node;
+  }
+  function polygon(parent,points,fill) {
+    return shape(parent,'polygon',{points:points.map(p=>projectPoint(...p).join(',')).join(' '),fill});
+  }
+  function line(a,b) {
+    const [x1,y1]=projectPoint(...a);
+    const [x2,y2]=projectPoint(...b);
+    shape(svg,'line',{x1,y1,x2,y2,stroke:'#b7cbd4','stroke-width':0.8});
+  }
+  function label(x,y,dx,dy,value,anchor) {
+    const [px,py]=projectPoint(x,y);
+    return shape(svg,'text',{x:px+dx,y:py+dy,class:'axis','text-anchor':anchor},value);
+  }
+  polygon(svg,[[0,0],[nx,0],[nx,ny],[0,ny]],'#eaf2f5');
+  for(let x=0;x<=nx;x++) line([x,0],[x,ny]);
+  for(let y=0;y<=ny;y++) line([0,y],[nx,y]);
+  data.days.forEach((day,x)=>{
+    if(x===0 || x===nx-1 || x%3===0) label(x+.5,ny,-5,13,day.slice(8)+'/'+day.slice(5,7),'end');
+  });
+  data.projects.forEach((p,y)=>{
+    const name=label(nx,y+.5,9,5,p.id,'start');
+    if(show.checked && p.url) shape(name,'title',{},p.url);
+  });
+  const cells=data.projects.flatMap((project,y)=>project.days.map((counts,x)=>({project,x,y,counts})))
+    .filter(cell=>total(cell.counts)>0)
+    .sort((a,b)=>(a.x+a.y)-(b.x+b.y));
+  function shade(hex,factor) {
+    return '#'+hex.slice(1).match(/../g).map(v=>Math.min(255,Math.round(parseInt(v,16)*factor)).toString(16).padStart(2,'0')).join('');
+  }
+  for(const {project,x,y,counts} of cells) {
+    const detail=[project.id,data.days[x],total(counts)+' commits',...data.categories.filter(type=>counts[type]).map(type=>type+' '+counts[type])].join(' · ');
+    const column=shape(svg,'g',{class:'column',role:'button',tabindex:0,'aria-label':detail});
+    shape(column,'title',{},detail);
+    const select=()=>{
+      const target=document.getElementById('iso-detail');
+      target.textContent=detail;
+      if(show.checked && project.url) {
+        const link=add(target,'a',' Repository ↗');
+        link.href=project.url;link.target='_blank';link.rel='noopener noreferrer';
+      }
+    };
+    column.onclick=select;
+    column.onkeydown=event=>{
+      if(event.key==='Enter'||event.key===' ') {event.preventDefault();select();}
+    };
+    const a=x+.17,b=x+.83,c=y+.17,d=y+.83;
+    let bottom=0;
+    let lastColor;
+    data.categories.forEach((type,i)=>{
+      const n=counts[type];
+      if(!n)return;
+      const high=bottom+n;
+      const color=colors[i];
+      polygon(column,[[a,d,bottom],[b,d,bottom],[b,d,high],[a,d,high]],color);
+      polygon(column,[[b,c,bottom],[b,d,bottom],[b,d,high],[b,c,high]],shade(color,.75));
+      bottom=high;
+      lastColor=color;
+    });
+    polygon(column,[[a,c,bottom],[b,c,bottom],[b,d,bottom],[a,d,bottom]],shade(lastColor,1.24));
+  }
+}
+function render() {
+  renderIsometric();
+  document.getElementById('iso-detail').textContent='Select a column to see its date and breakdown.';
+  const table=document.getElementById('timeline');
+  const profile=document.getElementById('profile');
+  table.replaceChildren(); profile.replaceChildren();
+  const head=add(add(table,'thead'),'tr');
+  add(head,'th','Project');
+  data.days.forEach(d=>add(head,'th',d.slice(8)+(d.endsWith('-29')?'/10':d.endsWith('-01')?'/11':'')));
+  add(head,'th','Total');
+  const body=add(table,'tbody');
+  data.projects.forEach((project,i)=>{
+    const row=add(body,'tr');
+    const label=add(row,'th',project.id);
+    label.scope='row';label.className='repo';
+    if(show.checked && project.url) {
+      const a=add(label,'a',project.url.replace('https://',''));
+      a.href=project.url;a.title=project.url;a.target='_blank';a.rel='noopener noreferrer';
+    }
+    project.days.forEach((day,j)=>{
+      const n=total(day);
+      const button=add(add(row,'td'),'button',n||'');
+      button.className='cell';
+      const tone=n===0?94:n<3?82:n<6?66:n<10?49:30;
+      button.style.background='hsl(172 55% '+tone+'%)';
+      button.style.color=tone<55?'white':'#173344';
+      const breakdown=Object.entries(day).map(([type,count])=>type+' '+count).join(', ');
+      button.title=project.id+' · '+data.days[j]+' · '+(breakdown||'No commits');
+      button.setAttribute('aria-label',button.title);
+      button.onclick=()=>document.getElementById('detail').textContent=button.title;
+    });
+    add(row,'th',total(aggregates[i]));
+    const line=add(profile,'div');line.className='profile';
+    add(line,'strong',project.id);
+    const bar=add(line,'div');bar.className='bar';
+    bar.setAttribute('aria-label',project.id+' · '+data.categories.map(type=>type+' '+aggregates[i][type]).join(', '));
+    data.categories.forEach((type,k)=>{
+      const n=aggregates[i][type];
+      if(n===0)return;
+      const segment=add(bar,'span');
+      segment.style.width=(100*n/max)+'%';
+      segment.style.background=colors[k];
+      segment.title=type+' · '+n;
+    });
+    add(line,'span',total(aggregates[i]));
+  });
+}
+data.categories.forEach((type,i)=>{
+  const item=add(document.getElementById('legend'),'span');
+  const dot=add(item,'span');dot.className='dot';dot.style.background=colors[i];
+  item.append(type);
+  document.getElementById('iso-key').append(item.cloneNode(true));
+});
+show.onchange=render;
+render();
+document.getElementById('export').onclick=()=>{
+  const doc=document.documentElement.cloneNode(true);
+  doc.querySelector('#data').textContent=JSON.stringify({...data,projects:data.projects.map(({id,days})=>({id,days}))});
+  for(const id of ['timeline','profile','legend','detail','iso','iso-key','iso-detail']) doc.querySelector('#'+id).replaceChildren();
+  const url=URL.createObjectURL(new Blob(['<!doctype html>\n'+doc.outerHTML],{type:'text/html'}));
+  const link=document.createElement('a');
+  link.href=url;link.download='project4-commit-activity-3d-anonymous.html';link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+</script>
+
+<script>globalThis.__codexVisualizationInitialGlobals={"statePersistence":"none","stateModelContext":"none","visualizationStyleVariables":{"--accent":"rgb(19, 52, 99)","--accent-foreground":"rgb(44, 103, 197)","--background":"rgb(14, 14, 14)","--border":"rgba(255, 255, 255, 0.15)","--border-strong":"rgba(255, 255, 255, 0.2)","--card":"color-mix(in oklab, rgb(237, 237, 237) 5%, transparent)","--card-foreground":"rgb(237, 237, 237)","--corner-shape":"round","--control-spacing":"12px","--cursor-interaction":"pointer","--destructive":"rgb(226, 85, 7)","--font-mono":"ui-monospace, SFMono-Regular, SF Mono, menlo, consolas, Liberation Mono, monospace","--font-sans":"-apple-system-body, ui-sans-serif, -apple-system, system-ui, Segoe UI, Helvetica, Apple Color Emoji, Arial, sans-serif, Segoe UI Emoji, Segoe UI Symbol","--font-size-base":"16px","--font-weight-normal":"400","--foreground":"rgb(237, 237, 237)","--input":"rgba(255, 255, 255, 0.2)","--muted":"color-mix(in srgb, rgb(237, 237, 237) 10%, transparent)","--muted-foreground":"rgb(175, 175, 175)","--popover":"rgb(33, 33, 33)","--popover-foreground":"rgb(237, 237, 237)","--primary":"rgb(44, 103, 197)","--primary-foreground":"rgb(13, 13, 13)","--radius":"8px","--radius-2xl":"16px","--radius-lg":"8px","--radius-md":"6px","--radius-sm":"4px","--ring":"rgb(2, 133, 255)","--secondary":"rgb(48, 48, 48)","--secondary-foreground":"rgb(237, 237, 237)","--blue":"rgb(2, 133, 255)","--orange":"rgb(251, 106, 34)","--green":"rgb(4, 184, 76)","--red":"rgb(250, 66, 62)","--purple":"rgb(146, 79, 247)","--yellow":"rgb(255, 195, 0)","--visualize-paint-gutter":"0px","--viz-series-1":"rgb(44, 103, 197)","--viz-series-2":"#f79951","--viz-series-3":"#71d689","--viz-series-4":"#f28ec0","--viz-series-5":"#aa90f1","--viz-series-6":"#54ccc2"},"visualizationTheme":"dark"};</script>
+<style id="codex-visualization-host-theme">
+:root {}
+</style>
+<script>
+(() => {
+  // Host colors are defaults; later authored styles can give the same names
+  // their own meaning (for example, --muted as a chart's label color).
+  const hostStyles = document.getElementById("codex-visualization-host-theme");
+  const hostStyle = hostStyles.sheet.cssRules[0].style;
+  // Typography, geometry and interaction cursors still follow the host.
+  const styleForProperty = (property) =>
+    /^--(?:font-|radius|corner-shape$|control-spacing$|cursor-interaction$|icon-size$|page-content-inline-inset$|page-header-clearance$|visualize-paint-gutter$)/.test(property)
+      ? document.documentElement.style
+      : hostStyle;
+  const initialGlobals =
+    globalThis.__codexVisualizationInitialGlobals ?? globalThis.openai;
+  delete globalThis.__codexVisualizationInitialGlobals;
+  if (initialGlobals?.statePersistence != null) {
+    globalThis.openai ??= {};
+    globalThis.openai.statePersistence = initialGlobals.statePersistence;
+    globalThis.openai.stateModelContext = initialGlobals.stateModelContext ?? "none";
+  }
+  if (!false) {
+    return;
+  }
+  let appliedProperties = [];
+  const applyHostStyleVariables = (styleVariables) => {
+    if (styleVariables == null || typeof styleVariables !== "object") {
+      return;
+    }
+    document.documentElement.toggleAttribute(
+      "data-visualize-page-inline-inset", typeof styleVariables["--page-content-inline-inset"] === "string",
+    );
+    document.documentElement.toggleAttribute(
+      "data-visualize-page-header", typeof styleVariables["--page-header-clearance"] === "string",
+    );
+    document.documentElement.toggleAttribute(
+      "data-visualize-live", typeof styleVariables["--font-line-height-base"] === "string",
+    );
+    for (const property of appliedProperties) {
+      styleForProperty(property).removeProperty(property);
+    }
+    appliedProperties = [];
+    for (const [property, value] of Object.entries(styleVariables)) {
+      if (property.startsWith("--") && typeof value === "string") {
+        styleForProperty(property).setProperty(property, value);
+        appliedProperties.push(property);
+      }
+    }
+  };
+
+  const syncHostStyles = (globals) => {
+    applyHostStyleVariables(globals?.visualizationStyleVariables);
+    if (globals?.visualizationTheme != null) {
+      hostStyles.dataset.visualizationTheme = globals.visualizationTheme;
+    }
+    const sandboxDocument = globalThis.frameElement?.ownerDocument;
+    if (sandboxDocument != null && globals?.visualizationTheme != null) {
+      let colorSchemeMeta = sandboxDocument.querySelector(
+        'meta[name="color-scheme"]',
+      );
+      if (colorSchemeMeta == null) {
+        colorSchemeMeta = sandboxDocument.createElement("meta");
+        colorSchemeMeta.name = "color-scheme";
+        sandboxDocument.head.appendChild(colorSchemeMeta);
+      }
+      colorSchemeMeta.content = globals.visualizationTheme;
+      sandboxDocument.documentElement.style.colorScheme =
+        globals.visualizationTheme;
+      // Paint the host surface behind transparent saved visualization documents.
+      sandboxDocument.documentElement.style.backgroundColor =
+        hostStyle.getPropertyValue("--background");
+    }
+  };
+
+  syncHostStyles(initialGlobals);
+  globalThis.addEventListener("openai:set_globals", (event) => {
+    syncHostStyles(event.detail?.globals);
+  });
+})();
+</script>
+
+
+<script>
+(() => {
+  const reportEnvironmentError = (value) => {
+    const error = value instanceof Error ? value : new Error(String(value));
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_error__",
+        {
+          message: error.message,
+          name: error.name,
+          stack: error.stack,
+        },
+      )
+      .catch(() => {});
+  };
+  const scriptSourceForRepair = (source) => {
+    if (!source) { return ""; }
+    try {
+      const base = new globalThis.URL("https://visualization.invalid/");
+      const url = new globalThis.URL(source, base);
+      if (url.protocol !== "http:" && url.protocol !== "https:") {
+        return url.protocol;
+      }
+      url.username = "";
+      url.password = "";
+      url.search = "";
+      url.hash = "";
+      if (url.origin === base.origin && !source.startsWith("//")) {
+        return url.pathname;
+      }
+      return url.href;
+    } catch {
+      return "";
+    }
+  };
+
+  globalThis.addEventListener("error", (event) => {
+    if (event.target?.localName === "script") {
+      // A script's own onerror may render a fallback or load an alternative.
+      // Let that handler run; failures it throws still reach the global error path.
+      const handlesError = typeof event.target.onerror === "function";
+      globalThis.queueMicrotask(() => {
+        if (!handlesError && !event.defaultPrevented) {
+          const source = scriptSourceForRepair(
+            event.target.getAttribute("src")?.trim().slice(0, 2048),
+          );
+          const error = new Error(source
+            ? "Visualization script could not be loaded: " + source
+            : "Visualization script could not be loaded");
+          error.name = "VisualizationScriptLoadError";
+          reportEnvironmentError(error);
+        }
+      });
+    } else if (event.target === globalThis) {
+      // The browser defers resize notifications to another frame; no script threw.
+      if (event.error == null && (
+        event.message === "ResizeObserver loop completed with undelivered notifications." ||
+        event.message === "ResizeObserver loop limit exceeded"
+      )) {
+        return;
+      }
+      reportEnvironmentError(event.error ?? event.message);
+    }
+  }, true);
+  globalThis.addEventListener("unhandledrejection", (event) => {
+    reportEnvironmentError(event.reason);
+  });
+})();
+</script>
+<script id="codex-visualization-variants">
+(() => {
+  let previousSnapshot = "[]";
+  let roots = [];
+  const report = () => {
+    roots = Array.from(
+      document.querySelectorAll(".viz-carousel[data-active-variant]"),
+    ).slice(0, 32);
+    const selectedVariants = roots.flatMap((root, carousel) => {
+      const variant = root.dataset.activeVariant;
+      const label = root.getAttribute("aria-label")?.slice(0, 256);
+      return variant ? [{
+        carousel,
+        ...(label == null ? {} : { label }),
+        variant: variant.slice(0, 256),
+      }] : [];
+    });
+    const snapshot = JSON.stringify(selectedVariants);
+    if (snapshot !== previousSnapshot) {
+      previousSnapshot = snapshot;
+      void globalThis.openai.callTool("__codex_visualization_annotations__", {
+        type: "variants",
+        selectedVariants,
+      }).catch(() => {});
+    }
+  };
+  const observer = new MutationObserver((records) => {
+    if (records.some((record) => record.type === "attributes") || roots.some((root) => !root.isConnected)) {
+      report();
+    }
+  });
+  observer.observe(document, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["data-active-variant"],
+  });
+  report();
+  globalThis.addEventListener("pagehide", () => observer.disconnect(), { once: true });
+})();
+</script>
+<script>
+(() => {
+  const selectorInRoot = (target, root) => {
+    const parts = [];
+    for (let element = target; element != null && parts.length < 64; element = element.parentElement) {
+      const id = element.id && globalThis.CSS?.escape?.(element.id);
+      if (id && id.length <= 256) {
+        const selector = ["#" + id, ...parts].join(" > ");
+        const matches = root.querySelectorAll(selector);
+        if (matches.length === 1 && matches[0] === target) {
+          return selector;
+        }
+      }
+      let index = 1;
+      for (let sibling = element.previousElementSibling; sibling != null; sibling = sibling.previousElementSibling) {
+        if (sibling.localName === element.localName) { index += 1; }
+      }
+      const tag = globalThis.CSS?.escape?.(element.localName) ?? element.localName;
+      parts.unshift(tag + ":nth-of-type(" + index + ")");
+      if (parts.join(" > ").length > 1024) { return null; }
+      if (element.parentElement == null) {
+        const selector = parts.join(" > ");
+        const matches = root.querySelectorAll(selector);
+        return matches.length === 1 && matches[0] === target ? selector : null;
+      }
+    }
+    return null;
+  };
+  const describeTarget = (element) => {
+    if (element == null || !element.isConnected) { return undefined; }
+    const tagName = element.localName.toLowerCase();
+    if (!/^[a-z][a-z0-9-]{0,63}$/.test(tagName)) { return undefined; }
+    const parts = [];
+    let current = element;
+    for (let depth = 0; depth < 16; depth += 1) {
+      const root = current.getRootNode();
+      const selector = selectorInRoot(current, root);
+      if (selector == null) { return undefined; }
+      parts.unshift(selector);
+      if (root === document) {
+        const selector = parts.length === 1 ? parts[0] : "shadow:" + parts.join(">>>");
+        if (selector.length > 1024) { return undefined; }
+        const label = (element.getAttribute("aria-label") || element.getAttribute("title") || "")
+          .replace(/[\u0000-\u001f\u007f-\u009f\u061c\u200e\u200f\u2028-\u202e\u2066-\u2069]/gu, " ")
+          .replace(/\s+/g, " ").trim().slice(0, 160);
+        return { selector, tagName, ...(label ? { label } : {}) };
+      }
+      if (!(root instanceof ShadowRoot) || root.mode !== "open") { return undefined; }
+      current = root.host;
+    }
+    return undefined;
+  };
+  let previousSnapshot = JSON.stringify({ isHovering: false });
+  const reportHover = (event, isHovering, isTouch = false, target) => {
+    const report = isTouch
+      ? { isHovering: false, pointerType: "touch" }
+      : { isHovering, ...(isHovering && target != null ? { target } : {}) };
+    const snapshot = JSON.stringify(report);
+    if (snapshot === previousSnapshot) {
+      return;
+    }
+    previousSnapshot = snapshot;
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_hover__",
+        { ...report, eventTime: globalThis.performance.timeOrigin + event.timeStamp },
+      )
+      .catch(() => {});
+  };
+
+  let hoveredElement;
+  let isTouchHover = false;
+  let latestHover = null;
+  let latestResetTime = 0;
+  const handlePointerHover = (event) => {
+    const isTouch = event.pointerType === "touch";
+    const element = isTouch ? undefined : event.composedPath().find((element) => element instanceof Element);
+    latestHover = { event, element, isTouch };
+    if (event.type === "pointermove" && element === hoveredElement && isTouch === isTouchHover) {
+      return;
+    }
+    hoveredElement = element;
+    isTouchHover = isTouch;
+    reportHover(event, !isTouch, isTouch, isTouch ? undefined : describeTarget(element));
+  };
+  const clearHover = (event) => {
+    hoveredElement = undefined;
+    isTouchHover = false;
+    latestHover = null;
+    reportHover(event, false);
+  };
+  globalThis.addEventListener("openai:set_globals", (event) => {
+    const resetTime = event.detail?.globals?.visualizationHoverReset;
+    if (typeof resetTime !== "number" || !Number.isFinite(resetTime) || resetTime <= latestResetTime) {
+      return;
+    }
+    latestResetTime = resetTime;
+    const latest = latestHover;
+    hoveredElement = undefined;
+    isTouchHover = false;
+    latestHover = null;
+    previousSnapshot = JSON.stringify({ isHovering: false });
+    // A host-observed exit can arrive after the pointer has already reentered.
+    if (latest != null && globalThis.performance.timeOrigin + latest.event.timeStamp > resetTime) {
+      latestHover = latest;
+      hoveredElement = latest.element;
+      isTouchHover = latest.isTouch;
+      reportHover(latest.event, !latest.isTouch, latest.isTouch,
+        latest.isTouch ? undefined : describeTarget(latest.element));
+    }
+  });
+  globalThis.addEventListener("pointerover", handlePointerHover, { capture: true });
+  // Moves between descendants in one shadow root do not emit pointerover outside
+  // that root. The identity guard avoids selector work while a target is unchanged.
+  globalThis.addEventListener("pointermove", handlePointerHover, { capture: true });
+  globalThis.addEventListener(
+    "pointerout",
+    (event) => {
+      if (event.pointerType !== "touch" && event.relatedTarget == null) {
+        clearHover(event);
+      }
+    },
+    { capture: true },
+  );
+  globalThis.addEventListener("pagehide", clearHover);
+})();
+</script>
+<script>
+(() => {
+  const report = (method) => {
+    void globalThis.openai.callTool("__codex_inline_visualization_input__", { method }).catch(() => {});
+  };
+  globalThis.addEventListener("pointerdown", () => report("pointer"), { capture: true });
+  globalThis.addEventListener("keydown", (event) => {
+    if (!event.isComposing && event.key !== "Shift" && !event.altKey && !event.ctrlKey && !event.metaKey) {
+      report(["Tab","ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(event.key) ? "keyboard-navigation" : "keyboard");
+    }
+  }, { capture: true });
+})();
+</script>
+<script>
+(() => {
+  const bubbledClicks = new WeakSet();
+  const interactiveSelector = [
+    "button", "input", "select", "textarea", "label", "summary", "a[href]",
+    "audio[controls]", "video[controls]", "[onclick]", "[data-visualization-interactive]",
+    '[contenteditable]:not([contenteditable="false"])',
+    ...[
+      "button", "checkbox", "combobox", "gridcell", "link", "listbox",
+      "menuitem", "menuitemcheckbox", "menuitemradio", "option", "radio",
+      "scrollbar", "searchbox", "slider", "spinbutton", "switch", "tab",
+      "textbox", "treeitem",
+    ].map((role) => '[role~="' + role + '"]'),
+  ].join(",");
+
+  globalThis.addEventListener("click", (event) => bubbledClicks.add(event));
+  globalThis.addEventListener("click", (event) => {
+    // Capture the path before a control can remove itself. Custom delegated
+    // controls can opt in with data-visualization-interactive.
+    const elements = event.composedPath().filter((target) => target instanceof Element);
+    const control = elements.find((element) => element.matches(interactiveSelector));
+    const widgetControl = event.isTrusted && control != null &&
+      !control.matches('img, [role~="img"]') &&
+      !elements.some((element) => element.matches('a[href], [role~="link"]'));
+    const isInteractiveTarget = control != null || elements.some((element) =>
+      element.hasAttribute("tabindex") && element.tabIndex >= 0) ||
+      (elements[0] != null && getComputedStyle(elements[0]).cursor === "pointer");
+    // Use a task, not a microtask: native dispatch can run microtasks between
+    // listeners. Propagation flags are reset when dispatch finishes:
+    // https://dom.spec.whatwg.org/#concept-event-dispatch
+    globalThis.setTimeout(() => {
+      void globalThis.openai.callTool("__codex_inline_visualization_click__", {
+        ...(widgetControl ? {widgetControl: true} : {}),
+        isInteractive: isInteractiveTarget || event.defaultPrevented ||
+          (event.bubbles && !bubbledClicks.has(event)),
+      }).catch(() => {});
+    }, 0);
+  }, { capture: true });
+})();
+</script>
+<script>
+(() => {
+  globalThis.addEventListener("keydown", (event) => {
+    if (event.isComposing || event.altKey || event.ctrlKey || event.metaKey ||
+      event.shiftKey || !["ArrowLeft", "ArrowRight", "Escape"].includes(event.key)) {
+      return;
+    }
+    const target = event.composedPath().find((element) => element instanceof HTMLElement);
+    const editable = target?.closest("[contenteditable]");
+    const editing = target && (target.isContentEditable ||
+      (editable && editable.getAttribute("contenteditable") !== "false") ||
+      target.closest('input, textarea, select, [role="slider"], [role="spinbutton"], [role="combobox"], [role="listbox"], [role="grid"], [role="tree"], [role="tablist"], [role="menu"]'));
+    if (event.key !== "Escape" && editing) { return; }
+    // Let the widget handle the key before forwarding it across the sandbox.
+    globalThis.setTimeout(() => {
+      if (!event.defaultPrevented && globalThis.openai?.displayMode === "fullscreen") {
+        void globalThis.openai.callTool("__codex_inline_visualization_preview_key__", {
+          key: event.key,
+        }).catch(() => {});
+      }
+    }, 0);
+  });
+})();
+</script>
+
+
+
+
+
+
+
+
+<script>
+(() => {
+  const contentRange = document.createRange();
+  let waitingForStreamRoot = false ? document.querySelector("main") : null;
+  const markStreamReady = () => {
+    waitingForStreamRoot = null;
+    globalThis.removeEventListener("openai:set_globals", onStreamGlobals);
+    void globalThis.openai.callTool("__codex_inline_visualization_ready__", {}).catch(() => {});
+  };
+  const onStreamGlobals = (event) => {
+    const update = event.detail?.globals?.__appBlockStream;
+    if (update?.isFinal) {
+      markStreamReady();
+    } else if (update != null) {
+      scheduleHeightReport();
+    }
+  };
+  let previousMeasurement = null;
+  let heightReportTimer = null;
+  const reportHeight = () => {
+    const bodyChildren = Array.from(document.body.children).filter(
+      (element) =>
+        element.tagName !== "SCRIPT" &&
+        element.tagName !== "STYLE" &&
+        element.getAttribute("role") !== "tooltip",
+    );
+    const bodyStyle = globalThis.getComputedStyle(document.body);
+    const contentWidth = Math.max(
+      0,
+      Math.round(
+        globalThis.innerWidth -
+          parseFloat(bodyStyle.paddingLeft) -
+          parseFloat(bodyStyle.paddingRight),
+      ),
+    );
+    let contentHeight;
+    if (bodyChildren.length === 0) {
+      contentRange.selectNodeContents(document.body);
+      contentHeight = contentRange.getBoundingClientRect().height;
+    } else if (bodyChildren.length === 1) {
+      const [bodyChild] = bodyChildren;
+      const childRect = bodyChild.getBoundingClientRect();
+      // Child margins can collapse above the root without adding to its height.
+      // The host adds body padding separately.
+      contentHeight =
+        Math.max(bodyChild.scrollHeight, childRect.height) +
+        Math.max(
+          0,
+          childRect.top -
+            document.body.getBoundingClientRect().top -
+            parseFloat(bodyStyle.paddingTop),
+        );
+    } else {
+      const bodyTop = document.body.getBoundingClientRect().top;
+      contentHeight = Math.max(
+        ...bodyChildren.map(
+          (bodyChild) => bodyChild.getBoundingClientRect().bottom - bodyTop,
+        ),
+      );
+    }
+    // A short first line is drawable before the chart is tall enough for a graphical preview.
+    // Check before deduplicating height: text can arrive inside a fixed-height empty box.
+    if (waitingForStreamRoot != null && contentWidth > 0 && (
+      contentHeight >= 32 ||
+      (contentHeight > 0 && waitingForStreamRoot.innerText.trim() !== "")
+    )) {
+      markStreamReady();
+    }
+    const viewportHeight = globalThis.innerHeight;
+    const previous = previousMeasurement;
+    previousMeasurement = { contentHeight, contentWidth, viewportHeight };
+    if (
+      previous != null &&
+      contentWidth === previous.contentWidth &&
+      contentHeight - previous.contentHeight ===
+        viewportHeight - previous.viewportHeight
+    ) {
+      return;
+    }
+
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_height__",
+        { height: contentHeight, width: contentWidth },
+      )
+      .catch(() => {});
+  };
+  const scheduleHeightReport = () => {
+    if (heightReportTimer != null) {
+      return;
+    }
+    // Offscreen frames can suspend animation callbacks while their content loads.
+    heightReportTimer = globalThis.setTimeout(() => {
+      heightReportTimer = null;
+      reportHeight();
+    }, 0);
+  };
+
+  const resizeObserver = new ResizeObserver(scheduleHeightReport);
+  const observeBodyChildren = () => {
+    for (const element of document.body.children) {
+      resizeObserver.observe(element);
+    }
+  };
+  resizeObserver.observe(document.body);
+  observeBodyChildren();
+  new MutationObserver(() => {
+    observeBodyChildren();
+    scheduleHeightReport();
+  }).observe(document.body, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["style", "class", "height", "width"],
+  });
+  globalThis.addEventListener("resize", scheduleHeightReport);
+  if (waitingForStreamRoot != null) {
+    globalThis.addEventListener("openai:set_globals", onStreamGlobals);
+    if (globalThis.openai?.__appBlockStream?.isFinal) {
+      markStreamReady();
+    }
+  }
+  reportHeight();
+})();
+</script>
+<style>
+html, body {
+  scrollbar-width: none !important;
+  
+}
+html::-webkit-scrollbar, body::-webkit-scrollbar { display: none !important; }
+</style>
+
+</body></html>
